@@ -26,14 +26,17 @@ npx github:PRAVIN-952006/mcp-audit demo
 | **[SupplyGuard](https://github.com/PRAVIN-952006/supplyguard)** | Python · CycloneDX · SPDX | Offline SBOM quality, package-URL identity, and supply-chain policy auditor (`SG001`–`SG011`) |
 | **[ActionScope](https://github.com/PRAVIN-952006/actionscope)** | Python · GitHub Actions | Fail-closed `GITHUB_TOKEN` permission, inheritance, and third-party action surface reporter |
 
+### Merged Upstream
+- **nih-at/libzip** — Data-descriptor seek overflow guard and compression `maximum_compressed_size` overflow/UB hardening: [`#657`](https://github.com/nih-at/libzip/pull/657), [`#659`](https://github.com/nih-at/libzip/pull/659)
+
 ### Active Upstream PRs & CLs (Open / Under Review)
 - **google/libultrahdr** — Safe-buffer, ICC profile, encoder bounds, resize-overflow, GainLUT RAII, and ARM64 NEON tail-handling fixes: [`#527`](https://github.com/google/libultrahdr/pull/527), [`#528`](https://github.com/google/libultrahdr/pull/528), [`#529`](https://github.com/google/libultrahdr/pull/529), [`#531`](https://github.com/google/libultrahdr/pull/531), [`#532`](https://github.com/google/libultrahdr/pull/532), [`#533`](https://github.com/google/libultrahdr/pull/533), [`#534`](https://github.com/google/libultrahdr/pull/534)
 - **webm/libwebp** (Chromium Gerrit) — ARM64 NEON rescaler overflow, SharpYUV SIMD saturation, and demux NULL-chunk guards: [`CL 8869769`](https://chromium-review.googlesource.com/c/webm/libwebp/+/8869769), [`CL 8869770`](https://chromium-review.googlesource.com/c/webm/libwebp/+/8869770), [`CL 8867389`](https://chromium-review.googlesource.com/c/webm/libwebp/+/8867389)
 - **pnggroup/libpng** — Defensive parser and NEON palette-offset hardening: [`#991`](https://github.com/pnggroup/libpng/pull/991), [`#992`](https://github.com/pnggroup/libpng/pull/992), [`#993`](https://github.com/pnggroup/libpng/pull/993)
 - **AOMediaCodec/libavif** — Codec boundary, gainmap non-finite/overflow, and memory-safety hardening: [`#3482`](https://github.com/AOMediaCodec/libavif/pull/3482), [`#3483`](https://github.com/AOMediaCodec/libavif/pull/3483), [`#3484`](https://github.com/AOMediaCodec/libavif/pull/3484), [`#3498`](https://github.com/AOMediaCodec/libavif/pull/3498), [`#3499`](https://github.com/AOMediaCodec/libavif/pull/3499)
-- **libjxl/libjxl** — `jxl::Span` safe-buffer and decoder hardening: [`#5167`](https://github.com/libjxl/libjxl/pull/5167), [`#5168`](https://github.com/libjxl/libjxl/pull/5168), [`#5170`](https://github.com/libjxl/libjxl/pull/5170), [`#5185`](https://github.com/libjxl/libjxl/pull/5185), [`#5187`](https://github.com/libjxl/libjxl/pull/5187), [`#5188`](https://github.com/libjxl/libjxl/pull/5188)
+- **libjxl/libjxl** — `jxl::Span` safe-buffer and decoder hardening: [`#5170`](https://github.com/libjxl/libjxl/pull/5170), [`#5185`](https://github.com/libjxl/libjxl/pull/5185), [`#5187`](https://github.com/libjxl/libjxl/pull/5187), [`#5188`](https://github.com/libjxl/libjxl/pull/5188), [`#5185`](https://github.com/libjxl/libjxl/pull/5185), [`#5187`](https://github.com/libjxl/libjxl/pull/5187), [`#5188`](https://github.com/libjxl/libjxl/pull/5188)
 - **lz4/lz4** — Frame bounds and NULL/UB safety hardening: [`#2186`](https://github.com/lz4/lz4/pull/2186)
-- **nih-at/libzip** — Archive parser, atomic extra-field, and compression overflow hardening: [`#657`](https://github.com/nih-at/libzip/pull/657), [`#658`](https://github.com/nih-at/libzip/pull/658), [`#659`](https://github.com/nih-at/libzip/pull/659)
+- **nih-at/libzip** — Atomic extra-field and local EF seek error hardening: [`#658`](https://github.com/nih-at/libzip/pull/658)
 - **pyupio/safety** — Pytest-harness fix for distributions with incomplete package metadata: [`#931`](https://github.com/pyupio/safety/pull/931)
 
 ### Technical Stack
