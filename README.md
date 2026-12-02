@@ -8,7 +8,7 @@ I focus on **C/C++ parser & memory-safety hardening**, **cryptographic wire-form
 Zero-dependency security scanner, live `stdio` & Streamable-HTTP/SSE JSON-RPC 2.0 prober, auto-hardener (`fix`), and cryptographic SHA-256 rug-pull detector for Model Context Protocol (MCP) servers (21 rules + GitHub Code Scanning SARIF 2.1.0).
 
 ```bash
-npx github:PRAVIN-952006/mcp-audit demo
+npx @pravin-952006/mcp-audit demo
 ```
 
 ### Engineering Focus
@@ -20,8 +20,8 @@ npx github:PRAVIN-952006/mcp-audit demo
 
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
-| **[mcp-audit](https://github.com/PRAVIN-952006/mcp-audit)** | TypeScript (zero-dep) · GitHub Action · SARIF | Security scanner (21 rules), live `stdio` & Streamable-HTTP/SSE prober, Unicode Tag decoder, auto-hardener, and SHA-256 rug-pull detector for MCP servers |
-| **[wirelint](https://github.com/PRAVIN-952006/wirelint)** | Rust (zero-dependency) · GitHub Action · SARIF | Fail-closed structural auditor for ASN.1 DER (`DER001`–`DER016`), RFC 7515 JWS/JWT (`JWS001`–`JWS010`), and RFC 8949/8152 COSE CBOR (`CBOR001`–`CBOR009`) |
+| **[mcp-audit](https://github.com/PRAVIN-952006/mcp-audit)** | TypeScript (zero-dep) · npm · GitHub Action · SARIF | Security scanner (21 rules), live `stdio` & Streamable-HTTP/SSE prober, Unicode Tag decoder, auto-hardener, and SHA-256 rug-pull detector for MCP servers |
+| **[wirelint](https://github.com/PRAVIN-952006/wirelint)** | Rust (zero-dep) · crates.io v1.0.0 · GitHub Action · SARIF | Fail-closed structural auditor for ASN.1 DER (`DER001`–`DER016`), RFC 7515 JWS/JWT (`JWS001`–`JWS010`), and RFC 8949/8152 COSE CBOR (`CBOR001`–`CBOR009`) |
 | **[SessionVeil](https://github.com/PRAVIN-952006/sessionveil)** | TypeScript · Vite · CLI | Structure-preserving secret sanitizer & residual-leak verifier for AI coding-agent transcripts (`.jsonl`) and MCP/OTel traces (`SV000`–`SV022`) |
 | **[SupplyGuard](https://github.com/PRAVIN-952006/supplyguard)** | Python · CycloneDX · SPDX | Offline SBOM quality, package-URL identity, and supply-chain policy auditor (`SG001`–`SG011`) |
 | **[ActionScope](https://github.com/PRAVIN-952006/actionscope)** | Python · GitHub Actions | Fail-closed `GITHUB_TOKEN` permission, inheritance, and third-party action surface reporter |
